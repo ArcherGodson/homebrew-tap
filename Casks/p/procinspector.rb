@@ -14,8 +14,8 @@ cask "procinspector" do
 
   auto_updates false
 
-  depends_on macos: ">= :sonoma"
-  depends_on arch: :arm
+  depends_on macos: :sonoma
+  depends_on arch: :arm64
 
   app "ProcInspector.app"
 
